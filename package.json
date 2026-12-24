@@ -15,7 +15,7 @@
     "release:check": "npm test && npm run build && npm run lint && node scripts/release-evidence.mjs"
   },
   "dependencies": {
-    "@forge/bridge": "7.1.0",
+    "@forge/bridge": "7.5.1",
     "@forge/resolver": "^2.0.0",
     "katex": "^0.18.7"
   },
