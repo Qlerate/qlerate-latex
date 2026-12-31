@@ -24,7 +24,9 @@ npm run forge -- install --product confluence --site <your-site>.atlassian.net
 The install asks an admin of the site to approve on first run. After that, `npm run deploy` updates
 the installed app in place. The checked wrapper refuses to deploy with a different Forge CLI version.
 Before a release, `npm run release:check` runs tests, builds, lints and writes `release-evidence.json`
-with the source commit, tool versions and SHA-256 hashes of the lockfile, manifest and built bundles.
+with the source commit, tool versions and SHA-512 hashes of the lockfile, manifest and built bundles.
+The receipt explicitly records `artifactDigestAlgorithm: "sha512"`; older receipts with implicit
+SHA-256 hashes are historical evidence, not new-release receipts.
 
 ## Using it
 
